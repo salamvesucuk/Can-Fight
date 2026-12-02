@@ -1,2 +1,2 @@
-# can_fight_tr.py(not ready)
-This is a easy python game
+# Adrian Fight
+This is a easy python game but german.
