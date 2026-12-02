@@ -1,2 +1,2 @@
-# Adrian Fight
-This is a easy python game but german.
+# Can Fight
+This is a easy python game but turkish.
